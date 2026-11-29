@@ -91,16 +91,58 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.button1 = new System.Windows.Forms.Button();
             this.panel6 = new System.Windows.Forms.Panel();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.panel7 = new System.Windows.Forms.Panel();
+            this.panel8 = new System.Windows.Forms.Panel();
+            this.panel9 = new System.Windows.Forms.Panel();
+            this.panel10 = new System.Windows.Forms.Panel();
+            this.panel11 = new System.Windows.Forms.Panel();
+            this.panel12 = new System.Windows.Forms.Panel();
+            this.panel13 = new System.Windows.Forms.Panel();
+            this.panel14 = new System.Windows.Forms.Panel();
+            this.panel15 = new System.Windows.Forms.Panel();
+            this.panel16 = new System.Windows.Forms.Panel();
+            this.panel17 = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.label13 = new System.Windows.Forms.Label();
+            this.label14 = new System.Windows.Forms.Label();
+            this.label15 = new System.Windows.Forms.Label();
+            this.label16 = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label21 = new System.Windows.Forms.Label();
+            this.label22 = new System.Windows.Forms.Label();
+            this.label23 = new System.Windows.Forms.Label();
+            this.label24 = new System.Windows.Forms.Label();
+            this.label25 = new System.Windows.Forms.Label();
+            this.label26 = new System.Windows.Forms.Label();
             this.panel2.SuspendLayout();
             this.panel4.SuspendLayout();
             this.panel5.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel6.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel7.SuspendLayout();
+            this.panel11.SuspendLayout();
+            this.panel16.SuspendLayout();
             this.SuspendLayout();
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(527, 36);
+            this.textBox1.Location = new System.Drawing.Point(80, 2);
             this.textBox1.Margin = new System.Windows.Forms.Padding(2);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(395, 20);
@@ -110,9 +152,9 @@
             // 
             this.panel2.BackColor = System.Drawing.Color.DarkGray;
             this.panel2.Controls.Add(this.comboBox1);
-            this.panel2.Location = new System.Drawing.Point(506, 312);
+            this.panel2.Location = new System.Drawing.Point(177, 23);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(136, 58);
+            this.panel2.Size = new System.Drawing.Size(64, 58);
             this.panel2.TabIndex = 10;
             // 
             // comboBox1
@@ -145,10 +187,10 @@
             "X ",
             "Y ",
             "Z"});
-            this.comboBox1.Location = new System.Drawing.Point(20, 19);
+            this.comboBox1.Location = new System.Drawing.Point(11, 19);
             this.comboBox1.Margin = new System.Windows.Forms.Padding(2);
             this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(92, 21);
+            this.comboBox1.Size = new System.Drawing.Size(39, 21);
             this.comboBox1.TabIndex = 2;
             this.comboBox1.Text = "A";
             // 
@@ -182,10 +224,10 @@
             "X ",
             "Y ",
             "Z"});
-            this.comboBox3.Location = new System.Drawing.Point(22, 19);
+            this.comboBox3.Location = new System.Drawing.Point(11, 19);
             this.comboBox3.Margin = new System.Windows.Forms.Padding(2);
             this.comboBox3.Name = "comboBox3";
-            this.comboBox3.Size = new System.Drawing.Size(92, 21);
+            this.comboBox3.Size = new System.Drawing.Size(39, 21);
             this.comboBox3.TabIndex = 4;
             this.comboBox3.Text = "H ";
             // 
@@ -219,10 +261,10 @@
             "X ",
             "Y ",
             "Z"});
-            this.comboBox2.Location = new System.Drawing.Point(23, 19);
+            this.comboBox2.Location = new System.Drawing.Point(11, 19);
             this.comboBox2.Margin = new System.Windows.Forms.Padding(2);
             this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(92, 21);
+            this.comboBox2.Size = new System.Drawing.Size(39, 21);
             this.comboBox2.TabIndex = 3;
             this.comboBox2.Text = "C ";
             // 
@@ -230,22 +272,23 @@
             // 
             this.panel4.BackColor = System.Drawing.Color.DarkGray;
             this.panel4.Controls.Add(this.comboBox2);
-            this.panel4.Location = new System.Drawing.Point(659, 312);
+            this.panel4.Location = new System.Drawing.Point(100, 23);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(136, 58);
+            this.panel4.Size = new System.Drawing.Size(62, 58);
             this.panel4.TabIndex = 11;
             // 
             // panel5
             // 
             this.panel5.BackColor = System.Drawing.Color.DarkGray;
             this.panel5.Controls.Add(this.comboBox3);
-            this.panel5.Location = new System.Drawing.Point(810, 312);
+            this.panel5.Location = new System.Drawing.Point(26, 23);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(136, 58);
+            this.panel5.Size = new System.Drawing.Size(62, 58);
             this.panel5.TabIndex = 11;
             // 
             // button3
             // 
+            this.button3.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button3.Location = new System.Drawing.Point(33, 55);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(35, 35);
@@ -256,6 +299,7 @@
             // 
             // button4
             // 
+            this.button4.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button4.Location = new System.Drawing.Point(74, 55);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(35, 35);
@@ -266,6 +310,7 @@
             // 
             // button5
             // 
+            this.button5.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button5.Location = new System.Drawing.Point(115, 55);
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(35, 35);
@@ -276,6 +321,7 @@
             // 
             // button6
             // 
+            this.button6.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button6.Location = new System.Drawing.Point(156, 55);
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(35, 35);
@@ -286,6 +332,7 @@
             // 
             // button7
             // 
+            this.button7.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button7.Location = new System.Drawing.Point(197, 55);
             this.button7.Name = "button7";
             this.button7.Size = new System.Drawing.Size(35, 35);
@@ -296,6 +343,7 @@
             // 
             // button8
             // 
+            this.button8.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button8.Location = new System.Drawing.Point(238, 55);
             this.button8.Name = "button8";
             this.button8.Size = new System.Drawing.Size(35, 35);
@@ -306,6 +354,7 @@
             // 
             // button9
             // 
+            this.button9.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button9.Location = new System.Drawing.Point(279, 55);
             this.button9.Name = "button9";
             this.button9.Size = new System.Drawing.Size(35, 35);
@@ -316,6 +365,7 @@
             // 
             // button10
             // 
+            this.button10.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button10.Location = new System.Drawing.Point(320, 55);
             this.button10.Name = "button10";
             this.button10.Size = new System.Drawing.Size(35, 35);
@@ -326,6 +376,7 @@
             // 
             // button11
             // 
+            this.button11.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button11.Location = new System.Drawing.Point(360, 55);
             this.button11.Name = "button11";
             this.button11.Size = new System.Drawing.Size(35, 35);
@@ -336,7 +387,8 @@
             // 
             // button12
             // 
-            this.button12.Location = new System.Drawing.Point(49, 96);
+            this.button12.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button12.Location = new System.Drawing.Point(51, 96);
             this.button12.Name = "button12";
             this.button12.Size = new System.Drawing.Size(35, 35);
             this.button12.TabIndex = 50;
@@ -346,7 +398,8 @@
             // 
             // button13
             // 
-            this.button13.Location = new System.Drawing.Point(90, 96);
+            this.button13.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button13.Location = new System.Drawing.Point(92, 96);
             this.button13.Name = "button13";
             this.button13.Size = new System.Drawing.Size(35, 35);
             this.button13.TabIndex = 51;
@@ -356,7 +409,8 @@
             // 
             // button14
             // 
-            this.button14.Location = new System.Drawing.Point(131, 96);
+            this.button14.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button14.Location = new System.Drawing.Point(133, 96);
             this.button14.Name = "button14";
             this.button14.Size = new System.Drawing.Size(35, 35);
             this.button14.TabIndex = 52;
@@ -366,7 +420,8 @@
             // 
             // button15
             // 
-            this.button15.Location = new System.Drawing.Point(172, 96);
+            this.button15.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button15.Location = new System.Drawing.Point(174, 96);
             this.button15.Name = "button15";
             this.button15.Size = new System.Drawing.Size(35, 35);
             this.button15.TabIndex = 53;
@@ -376,7 +431,8 @@
             // 
             // button16
             // 
-            this.button16.Location = new System.Drawing.Point(213, 96);
+            this.button16.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button16.Location = new System.Drawing.Point(215, 96);
             this.button16.Name = "button16";
             this.button16.Size = new System.Drawing.Size(35, 35);
             this.button16.TabIndex = 54;
@@ -386,7 +442,8 @@
             // 
             // button17
             // 
-            this.button17.Location = new System.Drawing.Point(254, 96);
+            this.button17.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button17.Location = new System.Drawing.Point(256, 96);
             this.button17.Name = "button17";
             this.button17.Size = new System.Drawing.Size(35, 35);
             this.button17.TabIndex = 55;
@@ -396,7 +453,8 @@
             // 
             // button18
             // 
-            this.button18.Location = new System.Drawing.Point(295, 96);
+            this.button18.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button18.Location = new System.Drawing.Point(297, 96);
             this.button18.Name = "button18";
             this.button18.Size = new System.Drawing.Size(35, 35);
             this.button18.TabIndex = 56;
@@ -406,7 +464,8 @@
             // 
             // button19
             // 
-            this.button19.Location = new System.Drawing.Point(336, 96);
+            this.button19.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.button19.Location = new System.Drawing.Point(338, 96);
             this.button19.Name = "button19";
             this.button19.Size = new System.Drawing.Size(35, 35);
             this.button19.TabIndex = 57;
@@ -416,6 +475,7 @@
             // 
             // button20
             // 
+            this.button20.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button20.Location = new System.Drawing.Point(33, 137);
             this.button20.Name = "button20";
             this.button20.Size = new System.Drawing.Size(35, 35);
@@ -426,6 +486,7 @@
             // 
             // button21
             // 
+            this.button21.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button21.Location = new System.Drawing.Point(74, 137);
             this.button21.Name = "button21";
             this.button21.Size = new System.Drawing.Size(35, 35);
@@ -436,6 +497,7 @@
             // 
             // button22
             // 
+            this.button22.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button22.Location = new System.Drawing.Point(115, 137);
             this.button22.Name = "button22";
             this.button22.Size = new System.Drawing.Size(35, 35);
@@ -446,6 +508,7 @@
             // 
             // button23
             // 
+            this.button23.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button23.Location = new System.Drawing.Point(156, 137);
             this.button23.Name = "button23";
             this.button23.Size = new System.Drawing.Size(35, 35);
@@ -456,6 +519,7 @@
             // 
             // button24
             // 
+            this.button24.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button24.Location = new System.Drawing.Point(197, 137);
             this.button24.Name = "button24";
             this.button24.Size = new System.Drawing.Size(35, 35);
@@ -466,6 +530,7 @@
             // 
             // button25
             // 
+            this.button25.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button25.Location = new System.Drawing.Point(238, 137);
             this.button25.Name = "button25";
             this.button25.Size = new System.Drawing.Size(35, 35);
@@ -476,6 +541,7 @@
             // 
             // button26
             // 
+            this.button26.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button26.Location = new System.Drawing.Point(278, 137);
             this.button26.Name = "button26";
             this.button26.Size = new System.Drawing.Size(35, 35);
@@ -486,6 +552,7 @@
             // 
             // button27
             // 
+            this.button27.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button27.Location = new System.Drawing.Point(319, 137);
             this.button27.Name = "button27";
             this.button27.Size = new System.Drawing.Size(35, 35);
@@ -496,6 +563,7 @@
             // 
             // button28
             // 
+            this.button28.ForeColor = System.Drawing.SystemColors.ControlText;
             this.button28.Location = new System.Drawing.Point(360, 137);
             this.button28.Name = "button28";
             this.button28.Size = new System.Drawing.Size(35, 35);
@@ -506,9 +574,9 @@
             // 
             // button29
             // 
-            this.button29.Location = new System.Drawing.Point(992, 141);
+            this.button29.Location = new System.Drawing.Point(97, 9);
             this.button29.Name = "button29";
-            this.button29.Size = new System.Drawing.Size(376, 50);
+            this.button29.Size = new System.Drawing.Size(376, 29);
             this.button29.TabIndex = 67;
             this.button29.Text = "ZAPIŠ";
             this.button29.UseVisualStyleBackColor = true;
@@ -517,7 +585,8 @@
             // checkBox1
             // 
             this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(15, 17);
+            this.checkBox1.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox1.Location = new System.Drawing.Point(85, 13);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(34, 17);
             this.checkBox1.TabIndex = 69;
@@ -527,7 +596,8 @@
             // checkBox2
             // 
             this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(55, 17);
+            this.checkBox2.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox2.Location = new System.Drawing.Point(125, 13);
             this.checkBox2.Name = "checkBox2";
             this.checkBox2.Size = new System.Drawing.Size(37, 17);
             this.checkBox2.TabIndex = 70;
@@ -537,7 +607,8 @@
             // checkBox3
             // 
             this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(98, 17);
+            this.checkBox3.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox3.Location = new System.Drawing.Point(168, 13);
             this.checkBox3.Name = "checkBox3";
             this.checkBox3.Size = new System.Drawing.Size(33, 17);
             this.checkBox3.TabIndex = 71;
@@ -547,7 +618,8 @@
             // checkBox4
             // 
             this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(137, 17);
+            this.checkBox4.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox4.Location = new System.Drawing.Point(207, 13);
             this.checkBox4.Name = "checkBox4";
             this.checkBox4.Size = new System.Drawing.Size(34, 17);
             this.checkBox4.TabIndex = 72;
@@ -557,7 +629,8 @@
             // checkBox5
             // 
             this.checkBox5.AutoSize = true;
-            this.checkBox5.Location = new System.Drawing.Point(177, 17);
+            this.checkBox5.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox5.Location = new System.Drawing.Point(247, 13);
             this.checkBox5.Name = "checkBox5";
             this.checkBox5.Size = new System.Drawing.Size(33, 17);
             this.checkBox5.TabIndex = 73;
@@ -567,7 +640,8 @@
             // checkBox6
             // 
             this.checkBox6.AutoSize = true;
-            this.checkBox6.Location = new System.Drawing.Point(216, 17);
+            this.checkBox6.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox6.Location = new System.Drawing.Point(286, 13);
             this.checkBox6.Name = "checkBox6";
             this.checkBox6.Size = new System.Drawing.Size(33, 17);
             this.checkBox6.TabIndex = 74;
@@ -577,7 +651,8 @@
             // checkBox7
             // 
             this.checkBox7.AutoSize = true;
-            this.checkBox7.Location = new System.Drawing.Point(255, 17);
+            this.checkBox7.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox7.Location = new System.Drawing.Point(325, 13);
             this.checkBox7.Name = "checkBox7";
             this.checkBox7.Size = new System.Drawing.Size(34, 17);
             this.checkBox7.TabIndex = 75;
@@ -587,7 +662,8 @@
             // checkBox8
             // 
             this.checkBox8.AutoSize = true;
-            this.checkBox8.Location = new System.Drawing.Point(295, 17);
+            this.checkBox8.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox8.Location = new System.Drawing.Point(365, 13);
             this.checkBox8.Name = "checkBox8";
             this.checkBox8.Size = new System.Drawing.Size(29, 17);
             this.checkBox8.TabIndex = 76;
@@ -597,7 +673,8 @@
             // checkBox9
             // 
             this.checkBox9.AutoSize = true;
-            this.checkBox9.Location = new System.Drawing.Point(330, 17);
+            this.checkBox9.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox9.Location = new System.Drawing.Point(400, 13);
             this.checkBox9.Name = "checkBox9";
             this.checkBox9.Size = new System.Drawing.Size(34, 17);
             this.checkBox9.TabIndex = 77;
@@ -607,7 +684,8 @@
             // checkBox10
             // 
             this.checkBox10.AutoSize = true;
-            this.checkBox10.Location = new System.Drawing.Point(33, 43);
+            this.checkBox10.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox10.Location = new System.Drawing.Point(103, 39);
             this.checkBox10.Name = "checkBox10";
             this.checkBox10.Size = new System.Drawing.Size(33, 17);
             this.checkBox10.TabIndex = 78;
@@ -617,7 +695,8 @@
             // checkBox11
             // 
             this.checkBox11.AutoSize = true;
-            this.checkBox11.Location = new System.Drawing.Point(72, 43);
+            this.checkBox11.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox11.Location = new System.Drawing.Point(142, 39);
             this.checkBox11.Name = "checkBox11";
             this.checkBox11.Size = new System.Drawing.Size(33, 17);
             this.checkBox11.TabIndex = 79;
@@ -627,7 +706,8 @@
             // checkBox12
             // 
             this.checkBox12.AutoSize = true;
-            this.checkBox12.Location = new System.Drawing.Point(111, 43);
+            this.checkBox12.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox12.Location = new System.Drawing.Point(181, 39);
             this.checkBox12.Name = "checkBox12";
             this.checkBox12.Size = new System.Drawing.Size(34, 17);
             this.checkBox12.TabIndex = 80;
@@ -637,7 +717,8 @@
             // checkBox13
             // 
             this.checkBox13.AutoSize = true;
-            this.checkBox13.Location = new System.Drawing.Point(151, 43);
+            this.checkBox13.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox13.Location = new System.Drawing.Point(221, 39);
             this.checkBox13.Name = "checkBox13";
             this.checkBox13.Size = new System.Drawing.Size(32, 17);
             this.checkBox13.TabIndex = 81;
@@ -647,7 +728,8 @@
             // checkBox14
             // 
             this.checkBox14.AutoSize = true;
-            this.checkBox14.Location = new System.Drawing.Point(189, 43);
+            this.checkBox14.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox14.Location = new System.Drawing.Point(259, 39);
             this.checkBox14.Name = "checkBox14";
             this.checkBox14.Size = new System.Drawing.Size(34, 17);
             this.checkBox14.TabIndex = 82;
@@ -657,7 +739,8 @@
             // checkBox15
             // 
             this.checkBox15.AutoSize = true;
-            this.checkBox15.Location = new System.Drawing.Point(227, 43);
+            this.checkBox15.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox15.Location = new System.Drawing.Point(297, 39);
             this.checkBox15.Name = "checkBox15";
             this.checkBox15.Size = new System.Drawing.Size(34, 17);
             this.checkBox15.TabIndex = 83;
@@ -667,7 +750,8 @@
             // checkBox16
             // 
             this.checkBox16.AutoSize = true;
-            this.checkBox16.Location = new System.Drawing.Point(265, 43);
+            this.checkBox16.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox16.Location = new System.Drawing.Point(335, 39);
             this.checkBox16.Name = "checkBox16";
             this.checkBox16.Size = new System.Drawing.Size(31, 17);
             this.checkBox16.TabIndex = 84;
@@ -677,7 +761,8 @@
             // checkBox17
             // 
             this.checkBox17.AutoSize = true;
-            this.checkBox17.Location = new System.Drawing.Point(299, 43);
+            this.checkBox17.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox17.Location = new System.Drawing.Point(369, 39);
             this.checkBox17.Name = "checkBox17";
             this.checkBox17.Size = new System.Drawing.Size(33, 17);
             this.checkBox17.TabIndex = 85;
@@ -687,7 +772,8 @@
             // checkBox18
             // 
             this.checkBox18.AutoSize = true;
-            this.checkBox18.Location = new System.Drawing.Point(15, 66);
+            this.checkBox18.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox18.Location = new System.Drawing.Point(85, 62);
             this.checkBox18.Name = "checkBox18";
             this.checkBox18.Size = new System.Drawing.Size(33, 17);
             this.checkBox18.TabIndex = 86;
@@ -697,7 +783,8 @@
             // checkBox19
             // 
             this.checkBox19.AutoSize = true;
-            this.checkBox19.Location = new System.Drawing.Point(55, 66);
+            this.checkBox19.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox19.Location = new System.Drawing.Point(125, 62);
             this.checkBox19.Name = "checkBox19";
             this.checkBox19.Size = new System.Drawing.Size(33, 17);
             this.checkBox19.TabIndex = 87;
@@ -707,7 +794,8 @@
             // checkBox20
             // 
             this.checkBox20.AutoSize = true;
-            this.checkBox20.Location = new System.Drawing.Point(98, 66);
+            this.checkBox20.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox20.Location = new System.Drawing.Point(168, 62);
             this.checkBox20.Name = "checkBox20";
             this.checkBox20.Size = new System.Drawing.Size(33, 17);
             this.checkBox20.TabIndex = 88;
@@ -717,7 +805,8 @@
             // checkBox21
             // 
             this.checkBox21.AutoSize = true;
-            this.checkBox21.Location = new System.Drawing.Point(137, 66);
+            this.checkBox21.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox21.Location = new System.Drawing.Point(207, 62);
             this.checkBox21.Name = "checkBox21";
             this.checkBox21.Size = new System.Drawing.Size(33, 17);
             this.checkBox21.TabIndex = 89;
@@ -727,7 +816,8 @@
             // checkBox22
             // 
             this.checkBox22.AutoSize = true;
-            this.checkBox22.Location = new System.Drawing.Point(177, 66);
+            this.checkBox22.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox22.Location = new System.Drawing.Point(247, 62);
             this.checkBox22.Name = "checkBox22";
             this.checkBox22.Size = new System.Drawing.Size(33, 17);
             this.checkBox22.TabIndex = 90;
@@ -737,7 +827,8 @@
             // checkBox23
             // 
             this.checkBox23.AutoSize = true;
-            this.checkBox23.Location = new System.Drawing.Point(217, 66);
+            this.checkBox23.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox23.Location = new System.Drawing.Point(287, 62);
             this.checkBox23.Name = "checkBox23";
             this.checkBox23.Size = new System.Drawing.Size(33, 17);
             this.checkBox23.TabIndex = 91;
@@ -747,7 +838,8 @@
             // checkBox24
             // 
             this.checkBox24.AutoSize = true;
-            this.checkBox24.Location = new System.Drawing.Point(255, 66);
+            this.checkBox24.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox24.Location = new System.Drawing.Point(325, 62);
             this.checkBox24.Name = "checkBox24";
             this.checkBox24.Size = new System.Drawing.Size(34, 17);
             this.checkBox24.TabIndex = 92;
@@ -757,7 +849,8 @@
             // checkBox25
             // 
             this.checkBox25.AutoSize = true;
-            this.checkBox25.Location = new System.Drawing.Point(295, 66);
+            this.checkBox25.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox25.Location = new System.Drawing.Point(365, 62);
             this.checkBox25.Name = "checkBox25";
             this.checkBox25.Size = new System.Drawing.Size(35, 17);
             this.checkBox25.TabIndex = 93;
@@ -767,7 +860,8 @@
             // checkBox26
             // 
             this.checkBox26.AutoSize = true;
-            this.checkBox26.Location = new System.Drawing.Point(330, 66);
+            this.checkBox26.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.checkBox26.Location = new System.Drawing.Point(400, 62);
             this.checkBox26.Name = "checkBox26";
             this.checkBox26.Size = new System.Drawing.Size(32, 17);
             this.checkBox26.TabIndex = 94;
@@ -802,9 +896,9 @@
             this.panel1.Controls.Add(this.checkBox15);
             this.panel1.Controls.Add(this.checkBox13);
             this.panel1.Controls.Add(this.checkBox14);
-            this.panel1.Location = new System.Drawing.Point(992, 197);
+            this.panel1.Location = new System.Drawing.Point(26, 40);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(376, 100);
+            this.panel1.Size = new System.Drawing.Size(510, 86);
             this.panel1.TabIndex = 95;
             // 
             // button1
@@ -847,36 +941,466 @@
             this.panel6.Controls.Add(this.button9);
             this.panel6.Controls.Add(this.button11);
             this.panel6.Controls.Add(this.button10);
-            this.panel6.Location = new System.Drawing.Point(518, 392);
+            this.panel6.Location = new System.Drawing.Point(77, 280);
             this.panel6.Name = "panel6";
             this.panel6.Size = new System.Drawing.Size(428, 184);
             this.panel6.TabIndex = 97;
+            this.panel6.Paint += new System.Windows.Forms.PaintEventHandler(this.panel6_Paint);
             this.panel6.MouseMove += new System.Windows.Forms.MouseEventHandler(this.panel6_MouseMove);
+            // 
+            // panel3
+            // 
+            this.panel3.BackColor = System.Drawing.Color.DimGray;
+            this.panel3.Controls.Add(this.panel1);
+            this.panel3.Controls.Add(this.button29);
+            this.panel3.Location = new System.Drawing.Point(432, 495);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(572, 137);
+            this.panel3.TabIndex = 98;
+            // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.Gray;
+            this.panel7.Controls.Add(this.label26);
+            this.panel7.Controls.Add(this.label25);
+            this.panel7.Controls.Add(this.label24);
+            this.panel7.Controls.Add(this.label23);
+            this.panel7.Controls.Add(this.textBox1);
+            this.panel7.Controls.Add(this.label22);
+            this.panel7.Controls.Add(this.label21);
+            this.panel7.Controls.Add(this.label20);
+            this.panel7.Controls.Add(this.label19);
+            this.panel7.Controls.Add(this.label18);
+            this.panel7.Controls.Add(this.label17);
+            this.panel7.Controls.Add(this.label16);
+            this.panel7.Controls.Add(this.label15);
+            this.panel7.Controls.Add(this.label14);
+            this.panel7.Controls.Add(this.label13);
+            this.panel7.Controls.Add(this.label12);
+            this.panel7.Controls.Add(this.label11);
+            this.panel7.Controls.Add(this.label10);
+            this.panel7.Controls.Add(this.label9);
+            this.panel7.Controls.Add(this.label8);
+            this.panel7.Controls.Add(this.label7);
+            this.panel7.Controls.Add(this.label6);
+            this.panel7.Controls.Add(this.label5);
+            this.panel7.Controls.Add(this.label4);
+            this.panel7.Controls.Add(this.label3);
+            this.panel7.Controls.Add(this.label2);
+            this.panel7.Controls.Add(this.label1);
+            this.panel7.Controls.Add(this.panel6);
+            this.panel7.Controls.Add(this.panel5);
+            this.panel7.Controls.Add(this.panel4);
+            this.panel7.Controls.Add(this.panel2);
+            this.panel7.ForeColor = System.Drawing.SystemColors.Control;
+            this.panel7.Location = new System.Drawing.Point(432, 22);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(572, 476);
+            this.panel7.TabIndex = 99;
+            // 
+            // panel8
+            // 
+            this.panel8.BackColor = System.Drawing.Color.DimGray;
+            this.panel8.Location = new System.Drawing.Point(420, 16);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(15, 616);
+            this.panel8.TabIndex = 99;
+            // 
+            // panel9
+            // 
+            this.panel9.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel9.Location = new System.Drawing.Point(77, 23);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(28, 10);
+            this.panel9.TabIndex = 98;
+            // 
+            // panel10
+            // 
+            this.panel10.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel10.Location = new System.Drawing.Point(145, 23);
+            this.panel10.Name = "panel10";
+            this.panel10.Size = new System.Drawing.Size(28, 29);
+            this.panel10.TabIndex = 99;
+            // 
+            // panel11
+            // 
+            this.panel11.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel11.Controls.Add(this.panel12);
+            this.panel11.Location = new System.Drawing.Point(111, 23);
+            this.panel11.Name = "panel11";
+            this.panel11.Size = new System.Drawing.Size(28, 29);
+            this.panel11.TabIndex = 99;
+            // 
+            // panel12
+            // 
+            this.panel12.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel12.Location = new System.Drawing.Point(29, 0);
+            this.panel12.Name = "panel12";
+            this.panel12.Size = new System.Drawing.Size(28, 10);
+            this.panel12.TabIndex = 99;
+            // 
+            // panel13
+            // 
+            this.panel13.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel13.Location = new System.Drawing.Point(379, 23);
+            this.panel13.Name = "panel13";
+            this.panel13.Size = new System.Drawing.Size(28, 29);
+            this.panel13.TabIndex = 99;
+            // 
+            // panel14
+            // 
+            this.panel14.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel14.Location = new System.Drawing.Point(413, 23);
+            this.panel14.Name = "panel14";
+            this.panel14.Size = new System.Drawing.Size(28, 29);
+            this.panel14.TabIndex = 99;
+            // 
+            // panel15
+            // 
+            this.panel15.BackColor = System.Drawing.Color.DarkKhaki;
+            this.panel15.Location = new System.Drawing.Point(447, 23);
+            this.panel15.Name = "panel15";
+            this.panel15.Size = new System.Drawing.Size(28, 54);
+            this.panel15.TabIndex = 99;
+            // 
+            // panel16
+            // 
+            this.panel16.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.panel16.Controls.Add(this.panel9);
+            this.panel16.Controls.Add(this.panel11);
+            this.panel16.Controls.Add(this.panel13);
+            this.panel16.Controls.Add(this.panel14);
+            this.panel16.Controls.Add(this.panel10);
+            this.panel16.Controls.Add(this.panel15);
+            this.panel16.Location = new System.Drawing.Point(432, -4);
+            this.panel16.Name = "panel16";
+            this.panel16.Size = new System.Drawing.Size(572, 27);
+            this.panel16.TabIndex = 98;
+            // 
+            // panel17
+            // 
+            this.panel17.BackColor = System.Drawing.Color.DimGray;
+            this.panel17.Location = new System.Drawing.Point(420, -1);
+            this.panel17.Name = "panel17";
+            this.panel17.Size = new System.Drawing.Size(15, 24);
+            this.panel17.TabIndex = 98;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label1.Location = new System.Drawing.Point(142, 102);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(27, 26);
+            this.label1.TabIndex = 98;
+            this.label1.Text = "Q";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label2.Location = new System.Drawing.Point(173, 102);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(30, 26);
+            this.label2.TabIndex = 99;
+            this.label2.Text = "W";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label3.Location = new System.Drawing.Point(207, 102);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(25, 26);
+            this.label3.TabIndex = 100;
+            this.label3.Text = "E";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label4.Location = new System.Drawing.Point(238, 102);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(25, 26);
+            this.label4.TabIndex = 101;
+            this.label4.Text = "R";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label5.Location = new System.Drawing.Point(271, 102);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(24, 26);
+            this.label5.TabIndex = 102;
+            this.label5.Text = "T";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label6.Location = new System.Drawing.Point(303, 102);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(24, 26);
+            this.label6.TabIndex = 103;
+            this.label6.Text = "Z";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label7.Location = new System.Drawing.Point(334, 102);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(25, 26);
+            this.label7.TabIndex = 104;
+            this.label7.Text = "U";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label8.Location = new System.Drawing.Point(365, 102);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(16, 26);
+            this.label8.TabIndex = 105;
+            this.label8.Text = "I";
+            this.label8.Click += new System.EventHandler(this.label8_Click);
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label9.Location = new System.Drawing.Point(385, 102);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(27, 26);
+            this.label9.TabIndex = 106;
+            this.label9.Text = "O";
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label10.Location = new System.Drawing.Point(158, 126);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(25, 26);
+            this.label10.TabIndex = 107;
+            this.label10.Text = "A";
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label11.Location = new System.Drawing.Point(189, 126);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(24, 26);
+            this.label11.TabIndex = 108;
+            this.label11.Text = "S";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label12.Location = new System.Drawing.Point(218, 126);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(25, 26);
+            this.label12.TabIndex = 109;
+            this.label12.Text = "D";
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label13.Location = new System.Drawing.Point(251, 126);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(24, 26);
+            this.label13.TabIndex = 110;
+            this.label13.Text = "F";
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label14.Location = new System.Drawing.Point(281, 126);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(26, 26);
+            this.label14.TabIndex = 111;
+            this.label14.Text = "G";
+            // 
+            // label15
+            // 
+            this.label15.AutoSize = true;
+            this.label15.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label15.Location = new System.Drawing.Point(312, 126);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(26, 26);
+            this.label15.TabIndex = 112;
+            this.label15.Text = "H";
+            // 
+            // label16
+            // 
+            this.label16.AutoSize = true;
+            this.label16.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label16.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label16.Location = new System.Drawing.Point(347, 126);
+            this.label16.Name = "label16";
+            this.label16.Size = new System.Drawing.Size(21, 26);
+            this.label16.TabIndex = 113;
+            this.label16.Text = "J";
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label17.Location = new System.Drawing.Point(375, 126);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(24, 26);
+            this.label17.TabIndex = 114;
+            this.label17.Text = "K";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label18.Location = new System.Drawing.Point(145, 150);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(24, 26);
+            this.label18.TabIndex = 115;
+            this.label18.Text = "P";
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label19.Location = new System.Drawing.Point(173, 150);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(24, 26);
+            this.label19.TabIndex = 116;
+            this.label19.Text = "Y";
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label20.Location = new System.Drawing.Point(207, 150);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(26, 26);
+            this.label20.TabIndex = 117;
+            this.label20.Tag = "X";
+            this.label20.Text = "X";
+            // 
+            // label21
+            // 
+            this.label21.AutoSize = true;
+            this.label21.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label21.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label21.Location = new System.Drawing.Point(238, 150);
+            this.label21.Name = "label21";
+            this.label21.Size = new System.Drawing.Size(25, 26);
+            this.label21.TabIndex = 118;
+            this.label21.Text = "C";
+            // 
+            // label22
+            // 
+            this.label22.AutoSize = true;
+            this.label22.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label22.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label22.Location = new System.Drawing.Point(270, 150);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(25, 26);
+            this.label22.TabIndex = 119;
+            this.label22.Text = "V";
+            // 
+            // label23
+            // 
+            this.label23.AutoSize = true;
+            this.label23.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label23.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label23.Location = new System.Drawing.Point(302, 150);
+            this.label23.Name = "label23";
+            this.label23.Size = new System.Drawing.Size(24, 26);
+            this.label23.TabIndex = 120;
+            this.label23.Text = "B";
+            // 
+            // label24
+            // 
+            this.label24.AutoSize = true;
+            this.label24.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label24.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label24.Location = new System.Drawing.Point(330, 150);
+            this.label24.Name = "label24";
+            this.label24.Size = new System.Drawing.Size(26, 26);
+            this.label24.TabIndex = 121;
+            this.label24.Text = "N";
+            // 
+            // label25
+            // 
+            this.label25.AutoSize = true;
+            this.label25.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label25.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label25.Location = new System.Drawing.Point(359, 150);
+            this.label25.Name = "label25";
+            this.label25.Size = new System.Drawing.Size(28, 26);
+            this.label25.TabIndex = 122;
+            this.label25.Text = "M";
+            // 
+            // label26
+            // 
+            this.label26.AutoSize = true;
+            this.label26.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label26.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label26.Location = new System.Drawing.Point(390, 150);
+            this.label26.Name = "label26";
+            this.label26.Size = new System.Drawing.Size(22, 26);
+            this.label26.TabIndex = 123;
+            this.label26.Text = "L";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.RosyBrown;
-            this.ClientSize = new System.Drawing.Size(1429, 632);
-            this.Controls.Add(this.panel6);
-            this.Controls.Add(this.panel1);
-            this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel5);
-            this.Controls.Add(this.panel4);
-            this.Controls.Add(this.button29);
-            this.Controls.Add(this.textBox1);
+            this.ClientSize = new System.Drawing.Size(1429, 686);
+            this.Controls.Add(this.panel17);
+            this.Controls.Add(this.panel16);
+            this.Controls.Add(this.panel8);
+            this.Controls.Add(this.panel3);
+            this.Controls.Add(this.panel7);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.panel2.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             this.panel5.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.panel6.ResumeLayout(false);
+            this.panel3.ResumeLayout(false);
+            this.panel7.ResumeLayout(false);
+            this.panel7.PerformLayout();
+            this.panel11.ResumeLayout(false);
+            this.panel16.ResumeLayout(false);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -944,6 +1468,44 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Panel panel6;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Panel panel7;
+        private System.Windows.Forms.Panel panel8;
+        private System.Windows.Forms.Panel panel9;
+        private System.Windows.Forms.Panel panel10;
+        private System.Windows.Forms.Panel panel11;
+        private System.Windows.Forms.Panel panel12;
+        private System.Windows.Forms.Panel panel13;
+        private System.Windows.Forms.Panel panel14;
+        private System.Windows.Forms.Panel panel15;
+        private System.Windows.Forms.Panel panel16;
+        private System.Windows.Forms.Panel panel17;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label26;
+        private System.Windows.Forms.Label label25;
+        private System.Windows.Forms.Label label24;
+        private System.Windows.Forms.Label label23;
+        private System.Windows.Forms.Label label22;
+        private System.Windows.Forms.Label label21;
+        private System.Windows.Forms.Label label20;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.Label label17;
+        private System.Windows.Forms.Label label16;
+        private System.Windows.Forms.Label label15;
+        private System.Windows.Forms.Label label14;
+        private System.Windows.Forms.Label label13;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label2;
     }
 }
 
