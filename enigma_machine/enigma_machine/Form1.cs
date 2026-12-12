@@ -45,30 +45,40 @@ namespace enigma_machine
         {
             string prvniClen = "";
             string druhyClen = "";
+            int pocet = 0;
+            int pocetSkrtnuto = 0;
             foreach (Control control in panel1.Controls)
             {
                 if(control is CheckBox checkBox)
                 {
-                    int pocet =  0;
-                    bool prvni = true; 
-                    while (pocet < 2)
+                    
+                    bool prvni = true;
+                    if (checkBox.Checked && pocet < 2)
                     {
-                        if(checkBox.Checked && prvni)
+                        if (prvni)
                         {
                             prvniClen = checkBox.Text;
-                            prvni = true;
+                            prvni = false;
                         }
-                        else if(checkBox.Checked && !prvni)
+                        else if (!prvni)
                         {
                             druhyClen = checkBox.Text;
                         }
                         pocet++;
+                        pocetSkrtnuto++;
+                    }
+                    else if (pocet == 2)
+                    {
+                        pocetSkrtnuto += 1;
                     }
                     
                 }
             }
-            Plugboard plug = new Plugboard(prvniClen, druhyClen);
-            plug.Zapsat();
+            if (pocetSkrtnuto == 2)
+            {
+                Plugboard plug = new Plugboard(prvniClen, druhyClen);
+                plug.Zapsat();
+            }
         }
 
         private void button3_Click(object sender, EventArgs e)
