@@ -43,14 +43,14 @@ namespace enigma_machine
 
         private void button29_Click(object sender, EventArgs e)
         {
-            foreach(Control control in panel1.Controls)
+            string prvniClen = "";
+            string druhyClen = "";
+            foreach (Control control in panel1.Controls)
             {
                 if(control is CheckBox checkBox)
                 {
                     int pocet =  0;
-                    bool prvni = true;
-                    string prvniClen = "";
-                    string druhyClen = "";
+                    bool prvni = true; 
                     while (pocet < 2)
                     {
                         if(checkBox.Checked && prvni)
@@ -64,8 +64,11 @@ namespace enigma_machine
                         }
                         pocet++;
                     }
+                    
                 }
             }
+            Plugboard plug = new Plugboard(prvniClen, druhyClen);
+            plug.Zapsat();
         }
 
         private void button3_Click(object sender, EventArgs e)
@@ -349,6 +352,26 @@ namespace enigma_machine
         button1.Location.X + e.X,
         button1.Location.Y + e.Y
     );
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel6_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
