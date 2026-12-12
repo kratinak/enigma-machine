@@ -25,7 +25,7 @@ namespace enigma_machine
         {
             dvojce.Add(clen1 + clen2);
         }
-        public char zmenaPismena(char c)
+        public char ZmenaPismena(char c)
         {
             bool nalezen = false;
             for (int i = 0; i < dvojce.Count() && !nalezen; i++)
