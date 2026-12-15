@@ -23,12 +23,12 @@ namespace enigma_machine
         }
         public char SifrovaniDesifrovani(ComboBox comboBox1 , ComboBox comboBox2,ComboBox comboBox3)
         {
-            plug.ZmenaPismena(c);
-            rotor.rotor1(c,comboBox1,comboBox2,comboBox3);
-            rotor.rotor2(c, comboBox2, comboBox3);
-            rotor.rotor3(c, comboBox3);
-            reflector.ReflectorObvodu(c,comboBox1, comboBox2,comboBox3);
-            plug.ZmenaPismena(c);
+            c = plug.ZmenaPismena(c);
+            c = rotor.rotor1(c,comboBox1,comboBox2,comboBox3);
+            c = rotor.rotor2(c, comboBox2, comboBox3);
+            c = rotor.rotor3(c, comboBox3);
+            c = reflector.ReflectorObvodu(c,comboBox1, comboBox2,comboBox3);
+            c = plug.ZmenaPismena(c);
             return c;
         }
 

@@ -19,7 +19,7 @@ namespace enigma_machine
         private char pismeno = '_';
         private void button1_Click(object sender, EventArgs e)
         {
-            if(pismeno == '_')
+            if(pismeno != '_')
             {
                 EnigmaEngine enigma = new EnigmaEngine(pismeno);
                 pismeno = enigma.SifrovaniDesifrovani(comboBox1, comboBox2, comboBox3);
@@ -38,7 +38,8 @@ namespace enigma_machine
 
         private void button13_Click(object sender, EventArgs e)
         {
-
+            char c = char.Parse(button13.Text);
+            pismeno = c;
         }
 
         private void button29_Click(object sender, EventArgs e)
@@ -356,19 +357,13 @@ namespace enigma_machine
             //textBox1.Text = s2;
         }
 
-        private void panel6_MouseMove(object sender, MouseEventArgs e)
-        {
-            panel6.Location = new Point(
-        button1.Location.X + e.X,
-        button1.Location.Y + e.Y
-    );
-        }
+
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            
         }
-
+ 
         private void label2_Click(object sender, EventArgs e)
         {
 
@@ -380,6 +375,39 @@ namespace enigma_machine
         }
 
         private void panel6_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void Form1_Activated(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void Form1_Paint(object sender, PaintEventArgs e)
+        {
+            
+        }
+
+        private void panel7_Paint(object sender, PaintEventArgs e)
+        {
+            Pen pen = new Pen(Color.Wheat, 3);
+            e.Graphics.DrawLine(pen, 280, 265, 280, 220);
+            e.Graphics.DrawLine(pen,280,220,530,220);
+            e.Graphics.DrawLine(pen, 280, 220, 280, 180);
+            e.Graphics.DrawLine(pen, 530, 220, 530, 500);
+            e.Graphics.DrawLine(pen, 530, 220, 530, 60);
+            e.Graphics.DrawLine(pen, 530, 60, 60, 60);
+        }
+
+        private void panel3_Paint(object sender, PaintEventArgs e)
+        {
+            Pen pen = new Pen(Color.Wheat, 3);
+            e.Graphics.DrawLine(pen, 530, 0, 530, 80);
+            e.Graphics.DrawLine(pen, 530, 80, 400, 80);
+        }
+
+        private void label28_Click(object sender, EventArgs e)
         {
 
         }

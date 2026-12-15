@@ -14,16 +14,18 @@ namespace enigma_machine
         char[] abeceda = { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
         public char ReflectorObvodu(char c,ComboBox comboBox1, ComboBox comboBox2, ComboBox comboBox3)
         {
-            for (int i = 0; i < abeceda.Length; i++)
+            bool nalezeno = false;
+            for (int i = 0; i < abeceda.Length && !nalezeno; i++)
             {
                 if (abeceda[i] == c)
                 {
                     c = nastaveni[i];
+                    nalezeno = true;
                 }
             }
-            rotor.rotor3(c, comboBox3);
-            rotor.rotor2(c, comboBox2, comboBox3);
-            rotor.rotor1(c,comboBox1, comboBox2, comboBox3);
+            c = rotor.rotor3(c, comboBox3);
+            c = rotor.rotor2(c, comboBox2, comboBox3);
+            c = rotor.rotor1opak(c,comboBox1, comboBox2, comboBox3);
             return c;
         }
 
