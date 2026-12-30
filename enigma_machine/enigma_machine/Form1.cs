@@ -17,10 +17,19 @@ namespace enigma_machine
             InitializeComponent();
         }
         private char pismeno = '_';
-        private void button1_Click(object sender, EventArgs e)
+        private async void button1_Click(object sender, EventArgs e)
         {
-            if(pismeno != '_')
+            label27.Location = new Point(275, 255);
+            label27.Text = pismeno.ToString();
+            if (pismeno != '_')
             {
+                int Y = 255;
+                while (label27.Location.Y != 215)
+                {
+                    label27.Location = new Point(275, Y);
+                    await Task.Delay(20);
+                    Y--;
+                }
                 EnigmaEngine enigma = new EnigmaEngine(pismeno);
                 pismeno = enigma.SifrovaniDesifrovani(comboBox1, comboBox2, comboBox3);
                 string s = textBox1.Text;
