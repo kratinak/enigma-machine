@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -13,6 +14,7 @@ namespace enigma_machine
         Plugboard plug = new Plugboard();
         Rotor rotor = new Rotor();
         Reflector reflector = new Reflector();
+        Animace animace = new Animace();
         public EnigmaEngine() 
         {
 
@@ -21,8 +23,10 @@ namespace enigma_machine
         {
             this.c = c;
         }
-        public char SifrovaniDesifrovani(ComboBox comboBox1 , ComboBox comboBox2,ComboBox comboBox3)
+        public char SifrovaniDesifrovani(ComboBox comboBox1 , ComboBox comboBox2,ComboBox comboBox3, System.Windows.Forms.Label label)
         {
+            animace.prirazeni(label);
+            animace.posunDoPlugboardu(label,c);
             c = plug.ZmenaPismena(c);
             c = rotor.rotor1(c,comboBox1,comboBox2,comboBox3);
             c = rotor.rotor2(c, comboBox2, comboBox3);

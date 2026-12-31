@@ -578,7 +578,7 @@
             // 
             // button29
             // 
-            this.button29.Location = new System.Drawing.Point(97, 9);
+            this.button29.Location = new System.Drawing.Point(97, 3);
             this.button29.Name = "button29";
             this.button29.Size = new System.Drawing.Size(376, 29);
             this.button29.TabIndex = 67;
@@ -590,7 +590,7 @@
             // 
             this.checkBox1.AutoSize = true;
             this.checkBox1.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox1.Location = new System.Drawing.Point(85, 13);
+            this.checkBox1.Location = new System.Drawing.Point(13, 11);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(34, 17);
             this.checkBox1.TabIndex = 69;
@@ -601,7 +601,7 @@
             // 
             this.checkBox2.AutoSize = true;
             this.checkBox2.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox2.Location = new System.Drawing.Point(125, 13);
+            this.checkBox2.Location = new System.Drawing.Point(53, 11);
             this.checkBox2.Name = "checkBox2";
             this.checkBox2.Size = new System.Drawing.Size(37, 17);
             this.checkBox2.TabIndex = 70;
@@ -612,7 +612,7 @@
             // 
             this.checkBox3.AutoSize = true;
             this.checkBox3.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox3.Location = new System.Drawing.Point(168, 13);
+            this.checkBox3.Location = new System.Drawing.Point(96, 11);
             this.checkBox3.Name = "checkBox3";
             this.checkBox3.Size = new System.Drawing.Size(33, 17);
             this.checkBox3.TabIndex = 71;
@@ -623,7 +623,7 @@
             // 
             this.checkBox4.AutoSize = true;
             this.checkBox4.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox4.Location = new System.Drawing.Point(207, 13);
+            this.checkBox4.Location = new System.Drawing.Point(135, 11);
             this.checkBox4.Name = "checkBox4";
             this.checkBox4.Size = new System.Drawing.Size(34, 17);
             this.checkBox4.TabIndex = 72;
@@ -634,7 +634,7 @@
             // 
             this.checkBox5.AutoSize = true;
             this.checkBox5.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox5.Location = new System.Drawing.Point(247, 13);
+            this.checkBox5.Location = new System.Drawing.Point(175, 11);
             this.checkBox5.Name = "checkBox5";
             this.checkBox5.Size = new System.Drawing.Size(33, 17);
             this.checkBox5.TabIndex = 73;
@@ -645,7 +645,7 @@
             // 
             this.checkBox6.AutoSize = true;
             this.checkBox6.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox6.Location = new System.Drawing.Point(286, 13);
+            this.checkBox6.Location = new System.Drawing.Point(214, 11);
             this.checkBox6.Name = "checkBox6";
             this.checkBox6.Size = new System.Drawing.Size(33, 17);
             this.checkBox6.TabIndex = 74;
@@ -656,7 +656,7 @@
             // 
             this.checkBox7.AutoSize = true;
             this.checkBox7.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox7.Location = new System.Drawing.Point(325, 13);
+            this.checkBox7.Location = new System.Drawing.Point(253, 11);
             this.checkBox7.Name = "checkBox7";
             this.checkBox7.Size = new System.Drawing.Size(34, 17);
             this.checkBox7.TabIndex = 75;
@@ -667,7 +667,7 @@
             // 
             this.checkBox8.AutoSize = true;
             this.checkBox8.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox8.Location = new System.Drawing.Point(365, 13);
+            this.checkBox8.Location = new System.Drawing.Point(293, 11);
             this.checkBox8.Name = "checkBox8";
             this.checkBox8.Size = new System.Drawing.Size(29, 17);
             this.checkBox8.TabIndex = 76;
@@ -678,7 +678,7 @@
             // 
             this.checkBox9.AutoSize = true;
             this.checkBox9.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox9.Location = new System.Drawing.Point(400, 13);
+            this.checkBox9.Location = new System.Drawing.Point(328, 11);
             this.checkBox9.Name = "checkBox9";
             this.checkBox9.Size = new System.Drawing.Size(34, 17);
             this.checkBox9.TabIndex = 77;
@@ -689,7 +689,7 @@
             // 
             this.checkBox10.AutoSize = true;
             this.checkBox10.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox10.Location = new System.Drawing.Point(103, 39);
+            this.checkBox10.Location = new System.Drawing.Point(31, 37);
             this.checkBox10.Name = "checkBox10";
             this.checkBox10.Size = new System.Drawing.Size(33, 17);
             this.checkBox10.TabIndex = 78;
@@ -700,7 +700,7 @@
             // 
             this.checkBox11.AutoSize = true;
             this.checkBox11.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox11.Location = new System.Drawing.Point(142, 39);
+            this.checkBox11.Location = new System.Drawing.Point(70, 37);
             this.checkBox11.Name = "checkBox11";
             this.checkBox11.Size = new System.Drawing.Size(33, 17);
             this.checkBox11.TabIndex = 79;
@@ -711,7 +711,7 @@
             // 
             this.checkBox12.AutoSize = true;
             this.checkBox12.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox12.Location = new System.Drawing.Point(181, 39);
+            this.checkBox12.Location = new System.Drawing.Point(109, 37);
             this.checkBox12.Name = "checkBox12";
             this.checkBox12.Size = new System.Drawing.Size(34, 17);
             this.checkBox12.TabIndex = 80;
@@ -722,7 +722,7 @@
             // 
             this.checkBox13.AutoSize = true;
             this.checkBox13.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox13.Location = new System.Drawing.Point(221, 39);
+            this.checkBox13.Location = new System.Drawing.Point(149, 37);
             this.checkBox13.Name = "checkBox13";
             this.checkBox13.Size = new System.Drawing.Size(32, 17);
             this.checkBox13.TabIndex = 81;
@@ -733,7 +733,7 @@
             // 
             this.checkBox14.AutoSize = true;
             this.checkBox14.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox14.Location = new System.Drawing.Point(259, 39);
+            this.checkBox14.Location = new System.Drawing.Point(187, 37);
             this.checkBox14.Name = "checkBox14";
             this.checkBox14.Size = new System.Drawing.Size(34, 17);
             this.checkBox14.TabIndex = 82;
@@ -744,7 +744,7 @@
             // 
             this.checkBox15.AutoSize = true;
             this.checkBox15.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox15.Location = new System.Drawing.Point(297, 39);
+            this.checkBox15.Location = new System.Drawing.Point(225, 37);
             this.checkBox15.Name = "checkBox15";
             this.checkBox15.Size = new System.Drawing.Size(34, 17);
             this.checkBox15.TabIndex = 83;
@@ -755,7 +755,7 @@
             // 
             this.checkBox16.AutoSize = true;
             this.checkBox16.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox16.Location = new System.Drawing.Point(335, 39);
+            this.checkBox16.Location = new System.Drawing.Point(263, 37);
             this.checkBox16.Name = "checkBox16";
             this.checkBox16.Size = new System.Drawing.Size(31, 17);
             this.checkBox16.TabIndex = 84;
@@ -766,7 +766,7 @@
             // 
             this.checkBox17.AutoSize = true;
             this.checkBox17.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox17.Location = new System.Drawing.Point(369, 39);
+            this.checkBox17.Location = new System.Drawing.Point(297, 37);
             this.checkBox17.Name = "checkBox17";
             this.checkBox17.Size = new System.Drawing.Size(33, 17);
             this.checkBox17.TabIndex = 85;
@@ -777,7 +777,7 @@
             // 
             this.checkBox18.AutoSize = true;
             this.checkBox18.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox18.Location = new System.Drawing.Point(85, 62);
+            this.checkBox18.Location = new System.Drawing.Point(13, 60);
             this.checkBox18.Name = "checkBox18";
             this.checkBox18.Size = new System.Drawing.Size(33, 17);
             this.checkBox18.TabIndex = 86;
@@ -788,7 +788,7 @@
             // 
             this.checkBox19.AutoSize = true;
             this.checkBox19.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox19.Location = new System.Drawing.Point(125, 62);
+            this.checkBox19.Location = new System.Drawing.Point(53, 60);
             this.checkBox19.Name = "checkBox19";
             this.checkBox19.Size = new System.Drawing.Size(33, 17);
             this.checkBox19.TabIndex = 87;
@@ -799,7 +799,7 @@
             // 
             this.checkBox20.AutoSize = true;
             this.checkBox20.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox20.Location = new System.Drawing.Point(168, 62);
+            this.checkBox20.Location = new System.Drawing.Point(96, 60);
             this.checkBox20.Name = "checkBox20";
             this.checkBox20.Size = new System.Drawing.Size(33, 17);
             this.checkBox20.TabIndex = 88;
@@ -810,7 +810,7 @@
             // 
             this.checkBox21.AutoSize = true;
             this.checkBox21.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox21.Location = new System.Drawing.Point(207, 62);
+            this.checkBox21.Location = new System.Drawing.Point(135, 60);
             this.checkBox21.Name = "checkBox21";
             this.checkBox21.Size = new System.Drawing.Size(33, 17);
             this.checkBox21.TabIndex = 89;
@@ -821,7 +821,7 @@
             // 
             this.checkBox22.AutoSize = true;
             this.checkBox22.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox22.Location = new System.Drawing.Point(247, 62);
+            this.checkBox22.Location = new System.Drawing.Point(175, 60);
             this.checkBox22.Name = "checkBox22";
             this.checkBox22.Size = new System.Drawing.Size(33, 17);
             this.checkBox22.TabIndex = 90;
@@ -832,7 +832,7 @@
             // 
             this.checkBox23.AutoSize = true;
             this.checkBox23.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox23.Location = new System.Drawing.Point(287, 62);
+            this.checkBox23.Location = new System.Drawing.Point(215, 60);
             this.checkBox23.Name = "checkBox23";
             this.checkBox23.Size = new System.Drawing.Size(33, 17);
             this.checkBox23.TabIndex = 91;
@@ -843,7 +843,7 @@
             // 
             this.checkBox24.AutoSize = true;
             this.checkBox24.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox24.Location = new System.Drawing.Point(325, 62);
+            this.checkBox24.Location = new System.Drawing.Point(253, 60);
             this.checkBox24.Name = "checkBox24";
             this.checkBox24.Size = new System.Drawing.Size(34, 17);
             this.checkBox24.TabIndex = 92;
@@ -854,7 +854,7 @@
             // 
             this.checkBox25.AutoSize = true;
             this.checkBox25.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox25.Location = new System.Drawing.Point(365, 62);
+            this.checkBox25.Location = new System.Drawing.Point(293, 60);
             this.checkBox25.Name = "checkBox25";
             this.checkBox25.Size = new System.Drawing.Size(35, 17);
             this.checkBox25.TabIndex = 93;
@@ -865,7 +865,7 @@
             // 
             this.checkBox26.AutoSize = true;
             this.checkBox26.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.checkBox26.Location = new System.Drawing.Point(400, 62);
+            this.checkBox26.Location = new System.Drawing.Point(328, 60);
             this.checkBox26.Name = "checkBox26";
             this.checkBox26.Size = new System.Drawing.Size(32, 17);
             this.checkBox26.TabIndex = 94;
@@ -900,9 +900,9 @@
             this.panel1.Controls.Add(this.checkBox15);
             this.panel1.Controls.Add(this.checkBox13);
             this.panel1.Controls.Add(this.checkBox14);
-            this.panel1.Location = new System.Drawing.Point(26, 40);
+            this.panel1.Location = new System.Drawing.Point(103, 33);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(452, 86);
+            this.panel1.Size = new System.Drawing.Size(361, 86);
             this.panel1.TabIndex = 95;
             // 
             // button1
@@ -956,17 +956,17 @@
             this.panel3.BackColor = System.Drawing.Color.DimGray;
             this.panel3.Controls.Add(this.panel1);
             this.panel3.Controls.Add(this.button29);
-            this.panel3.Location = new System.Drawing.Point(442, 532);
+            this.panel3.Location = new System.Drawing.Point(442, 533);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(572, 137);
+            this.panel3.Size = new System.Drawing.Size(572, 136);
             this.panel3.TabIndex = 98;
             this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
             // panel7
             // 
             this.panel7.BackColor = System.Drawing.Color.Gray;
-            this.panel7.Controls.Add(this.panel18);
             this.panel7.Controls.Add(this.label27);
+            this.panel7.Controls.Add(this.panel18);
             this.panel7.Controls.Add(this.label26);
             this.panel7.Controls.Add(this.label25);
             this.panel7.Controls.Add(this.label24);
@@ -1027,7 +1027,7 @@
             // label27
             // 
             this.label27.AutoSize = true;
-            this.label27.Location = new System.Drawing.Point(264, 449);
+            this.label27.Location = new System.Drawing.Point(23, 433);
             this.label27.Name = "label27";
             this.label27.Size = new System.Drawing.Size(48, 13);
             this.label27.TabIndex = 124;

@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -17,21 +18,46 @@ namespace enigma_machine
             InitializeComponent();
         }
         private char pismeno = '_';
-        private async void button1_Click(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
             label27.Location = new Point(275, 255);
             label27.Text = pismeno.ToString();
             if (pismeno != '_')
             {
-                int Y = 255;
-                while (label27.Location.Y != 215)
-                {
-                    label27.Location = new Point(275, Y);
-                    await Task.Delay(20);
-                    Y--;
-                }
+                //int Y = 255;
+                //int X = 275;
+                //while (label27.Location.Y != 215)
+                //{
+                //    label27.Location = new Point(275, Y);
+                //    await Task.Delay(10);
+                //    Y -= 2;
+                //}
+                //while (label27.Location.X != 525)
+                //{
+                //    label27.Location = new Point(X, Y);
+                //    await Task.Delay(10);
+                //    X +=  2;
+                //}
+                //while (label27.Location.Y != 453)
+                //{
+                //    label27.Location = new Point(X, Y);
+                //    await Task.Delay(10);
+                //    Y += 2;
+                //}
+                //while (label27.Location.X != 277)
+                //{
+                //    label27.Location = new Point(X, Y);
+                //    await Task.Delay(10);
+                //    X -= 2;
+                //}
+                //while (label27.Location.Y != 458)
+                //{
+                //    label27.Location = new Point(X, Y);
+                //    await Task.Delay(10);
+                //    Y += 2;
+                //}
                 EnigmaEngine enigma = new EnigmaEngine(pismeno);
-                pismeno = enigma.SifrovaniDesifrovani(comboBox1, comboBox2, comboBox3);
+                pismeno = enigma.SifrovaniDesifrovani(comboBox1, comboBox2, comboBox3,label27);
                 string s = textBox1.Text;
                 string s2 = s + pismeno;
                 textBox1.Text = s2;
@@ -404,16 +430,18 @@ namespace enigma_machine
             e.Graphics.DrawLine(pen, 280, 265, 280, 220);
             e.Graphics.DrawLine(pen,280,220,530,220);
             e.Graphics.DrawLine(pen, 280, 220, 280, 180);
-            e.Graphics.DrawLine(pen, 530, 220, 530, 500);
+            e.Graphics.DrawLine(pen, 530, 220, 530, 460);
+            e.Graphics.DrawLine(pen, 530, 460, 282, 460);
+            e.Graphics.DrawLine(pen, 282, 460, 282, 500);
             e.Graphics.DrawLine(pen, 530, 220, 530, 60);
             e.Graphics.DrawLine(pen, 530, 60, 60, 60);
         }
 
         private void panel3_Paint(object sender, PaintEventArgs e)
         {
-            Pen pen = new Pen(Color.Wheat, 3);
-            e.Graphics.DrawLine(pen, 530, 0, 530, 80);
-            e.Graphics.DrawLine(pen, 530, 80, 400, 80);
+            //Pen pen = new Pen(Color.Wheat, 3);
+            //e.Graphics.DrawLine(pen, 530, 0, 530, 80);
+            //e.Graphics.DrawLine(pen, 530, 80, 400, 80);
         }
 
         private void label28_Click(object sender, EventArgs e)
